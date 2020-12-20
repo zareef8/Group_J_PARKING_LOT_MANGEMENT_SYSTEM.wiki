@@ -63,4 +63,6 @@ In the main start up menu if the selection is 2 "Enter as Customer" feature is c
 
 ### Exit ###
 If selection is 3: "exit" feature is chosen and the program will save all stored information in a text file and then close the program. The next time the program is run again all saved information in the text file is loaded again to the program. This feature will also force exit all the existing vehicles in the parking lot, display all stored information and close the program if any key is pressed. The exit feature should only be entered if owner plans to close the parking lot. Press any key to close the program.
+PLEASE REMEMBER IF EXIT OPTION IS NOT CHOSEN AND THE PROGRAM IS FORCE CLOSED NO DATA WILL BE SAVED
+
 ![exit](https://user-images.githubusercontent.com/71241275/102702929-4a785780-4236-11eb-8eb7-8fe55ff6af60.jpg)

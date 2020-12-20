@@ -39,3 +39,4 @@ For a particular customer these information are stored :
 
 All information is saved in a text file when the "exit" option is chosen in the main menu which saves the information and closes the program.
 The next time the program is opened all the saved information in the text file is loaded back to the program again for further use. 
+## If the program is closed in another way other than pressing the "exit" option no information will be saved!

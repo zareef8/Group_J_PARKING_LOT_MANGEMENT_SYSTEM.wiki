@@ -1,4 +1,8 @@
-After Running the program the  welcome screen is shown. Press any key to view the main startup menu :
+After Running the program the startup welcome screen is shown. Here any stored data in the text file is loaded and ready to be used.
+
+![startup](https://user-images.githubusercontent.com/71241275/102702957-c2468200-4236-11eb-80af-11f1db3765af.jpg)
+
+Press any key to view the main startup menu:
 
 ![mysc](https://user-images.githubusercontent.com/71241275/102698139-24888e00-4209-11eb-80d7-6227cf06722a.jpg)
 
@@ -55,4 +59,8 @@ In the main start up menu if the selection is 2 "Enter as Customer" feature is c
 ##### Number of spaces available  
   If the selection is 3: "Number of space available" feature is chosen and the program displays the total number of parking spots available in the lot. Press any key   to go back to the main startup menu.
 ##### Add monthly pass
-  If the selection is 4: "Add monthly Pass" feature is chosen and the program will ask to enter customer name and license plate which must be valid and exist in the     record. If the inputs are valid the pprogram will ask to enter Y or N to purchase a 100 dollar monthly pass. If Y is chosen the pass is added to the customer if N     is chosen then pass is not added.Press any key to go back to the main startup menu.
+  If the selection is 4: "Add monthly Pass" feature is chosen and the program will ask to enter customer name and license plate which must be valid and exist in the     record. If the inputs are valid the program will ask to enter Y or N to purchase a 100 dollar monthly pass. If Y is chosen the pass is added to the customer if N     is chosen then pass is not added. Press any key to go back to the main startup menu.
+
+### Exit ###
+If selection is 3: "exit" feature is chosen and the program will save all stored information in a text file and then close the program. The next time the program is run again all saved information in the text file is loaded again to the program. This feature will also force exit all the existing vehicles in the parking lot, display all stored information and close the program if any key is pressed. The exit feature should only be entered if owner plans to close the parking lot. Press any key to close the program.
+![exit](https://user-images.githubusercontent.com/71241275/102702929-4a785780-4236-11eb-8eb7-8fe55ff6af60.jpg)

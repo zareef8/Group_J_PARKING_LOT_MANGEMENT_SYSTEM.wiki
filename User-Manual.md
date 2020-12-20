@@ -1,4 +1,5 @@
 After Running the program the startup welcome screen is shown. Here any stored data in the text file is loaded and ready to be used.
+Please any key and press enter.
 
 ![startup](https://user-images.githubusercontent.com/71241275/102702957-c2468200-4236-11eb-80af-11f1db3765af.jpg)
 

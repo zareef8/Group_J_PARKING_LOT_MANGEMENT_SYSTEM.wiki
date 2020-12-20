@@ -40,26 +40,32 @@ To understand the flow of data and the design of the project please visit the Pr
 > The function prints all vehicles which are added to the blacklist 
 
 * void printAllParked()
-> 
+> This function will print all the vehicle information which is currently parked in the parking space
 
-* int SearchByLicensePlate()
+* int SearchByLicensePlate() 
+> This will take the License plate number from User and Displays all entries for that Specific Vehicle
+> If that matches the information from real-time entry and from the saved text file.
+> The function returns 1 if the information is found otherwise it returns 0.
 
 * int loadFromFile()
+> This will load data from the Text file. Name of the text file is data.txt.
+> if the file can not be opened then it will show Error! File not opened to let the user know
+> The function will return 1 if the data could be loaded successfully otherwise
+> if the file is not found it will return 0
 
 * int saveIntoFile()
+> It will save all the unsaved information to the data.txt file for future recall of the system
+> If no information the it will show database is empty
+> Will return 1 for a successful Save into data.txt otherwise it will return 0
 
 * double averageParkTime()
+> Calculate the total average time of park for all vehicles. Returns the average time of park
 
 * int sd()
+> Calculates the standard deviation of time of park for all vehicles and returns it.
 
 * int test_past30Days()
+> Displays information of all the vehicles parked in the last 30 days. returns 1 for a successful display otherwise returns 0.
 
-* void Admin_menu()
-
-* void Blacklist_menu() 
-
-* void Reports_menu()
-
-* void initial_menu()
-
-* void Customer_menu()
+* void menu()
+> These are the menus which will be displayed in the program. The function just prints the menu options for the admin and client side.

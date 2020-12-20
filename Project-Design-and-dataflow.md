@@ -1,5 +1,5 @@
 # Data Flow
-The full project flowchart pdf version can be found here: https://github.com/zareef8/Group_J_PARKING_LOT_MANGEMENT_SYSTEM/blob/zareef/PARKING_LOT_FLOW_CHART.pdf
+The full project flowchart pdf version can be found here: https://github.com/zareef8/Group_J_PARKING_LOT_MANGEMENT_SYSTEM/blob/Master/Docs/PakingLotFlowChart.pdf
 
 The program is divided into two distinct sections based on users, these users being the Admin and the Clients. 
 ## Admin Side

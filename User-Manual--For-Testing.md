@@ -1,0 +1,24 @@
+The instructions on how to run the test program is given in the installation section of Readme.md
+
+After running the test program, the welcome screen will pop up and then press any key to continue:
+
+![make test](https://user-images.githubusercontent.com/71241275/102728703-42ceb680-42fb-11eb-9977-3c0669399000.jpg)
+
+Fig. Test Program welcome page
+
+
+You can choose the functions which you want to test and the program will display the results as well as store in a log file located in /bin/test_result_data.txt 
+
+
+
+![testmenu](https://user-images.githubusercontent.com/71241275/102728710-5843e080-42fb-11eb-9fab-41b1058f2ac3.jpg)
+
+Fig. Test program menu
+
+
+An example is shown below of how the output will look if the selection is 1, which is to test the validateAdmin function which is a password checker.
+
+
+![test1](https://user-images.githubusercontent.com/71241275/102728843-09e31180-42fc-11eb-9997-e4dd1839cb07.jpg)
+
+Fig. Output for testing fucntion validateAdmin

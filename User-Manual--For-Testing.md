@@ -2,7 +2,8 @@ The instructions on how to run the test program is given in the installation sec
 
 After running the test program, the welcome screen will pop up and then press any key to continue:
 
-![make test](https://user-images.githubusercontent.com/71241275/102728703-42ceb680-42fb-11eb-9977-3c0669399000.jpg)
+![newtestcode](https://user-images.githubusercontent.com/71241275/102735045-6865bb00-430f-11eb-90a4-cb86edb7d442.jpg)
+
 
 Fig. Test Program welcome page
 

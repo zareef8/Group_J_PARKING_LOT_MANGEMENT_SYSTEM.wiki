@@ -20,6 +20,7 @@ Fig. Test program menu
 An example is shown below of how the output will look if the selection is 1, which is to test the validateAdmin function which is a password checker.
 
 
-![test1](https://user-images.githubusercontent.com/71241275/102728843-09e31180-42fc-11eb-9997-e4dd1839cb07.jpg)
+![zzzzzz](https://user-images.githubusercontent.com/71241275/102736608-5554ea00-4313-11eb-94dd-c75a31f4ef36.jpg)
+
 
 Fig. Output for testing fucntion validateAdmin

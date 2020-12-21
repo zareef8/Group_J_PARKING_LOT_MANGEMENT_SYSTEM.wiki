@@ -1,6 +1,17 @@
 # File structure and organization
 The files are structured as follows:
 
+![directiryyy](https://user-images.githubusercontent.com/71241275/102732806-a95ad100-4309-11eb-9551-f4622550f91c.jpg)
+
+* /bin is where the executables are stored and it also contains a data.txt file which is needed for the executable program
+* /data contain the data.txt which is used by the functions
+* /Docs contains the flowchart of the program
+* /include has the header files
+* /src contains all the source code for the functions used
+* /test test folder everything required for testing: source file and sample data files 
+* /Makefile contains the makefile which is needed to run the program
+* /README.md has the readme file for this program
+
 
 To understand the flow of data and the design of the project please visit the Project Design and data flow page: https://github.com/zareef8/Group_J_PARKING_LOT_MANGEMENT_SYSTEM/wiki/Project-Design-and-dataflow
 
@@ -25,7 +36,8 @@ To understand the flow of data and the design of the project please visit the Pr
 > Function is used when a vehicle is exiting the parking lot. It returns 1 upon successful exit or return 0 otherwise.
 
 * int closingParkingLot()
-> Function is used when closing the parking lot. All parked vehicles are departed and the information is saved in a text file. The function returns 1 if > there were cars parked while closing. If the parking lot was already empty it returns 0.
+> Function is used when closing the parking lot. All parked vehicles are departed and the information is saved in a text file. 
+> The function returns 1 if there were cars parked while closing. If the parking lot was already empty it returns 0.
 
 * int AddMonthlyPass()
 > The function is used when a customer wants to buy a pass. It returns 1 if the pass was successfully activated otherwise it returns 0.
@@ -55,7 +67,7 @@ To understand the flow of data and the design of the project please visit the Pr
 
 * int saveIntoFile()
 > It will save all the unsaved information to the data.txt file for future recall of the system
-> If no information the it will show database is empty
+> If there is no information the it will show database is empty
 > Will return 1 for a successful Save into data.txt otherwise it will return 0
 
 * double averageParkTime()

@@ -23,11 +23,13 @@ To understand the flow of data and the design of the project please visit the Pr
 * int TotalParked()
 > The function will return the total number of vehicles currently parked in the lot.
 
+
 * int TotalVehicles()
 > The function will return the total number of vehicles which entered the parking lot.
 
-* void printAll()
+* int printAll()
 > The function prints the information for all the vehicles which entered the parking lot.
+> returns 1 if successful, otherwise 0.
 
 * int ArrivalOfVehicle()
 >  Function is used when a vehicle enters the parking lot. It returns 1 upon successful entrance or returns 0 otherwise.
@@ -48,11 +50,13 @@ To understand the flow of data and the design of the project please visit the Pr
 * int RemoveFromBlackList()
 > The function is used to remove a vehicle from the blacklist. Returns 1 if successfully removed or returns 0 otherwise.
 
-* void printAllBlacklisted()
+* int printAllBlacklisted()
 > The function prints all vehicles which are added to the blacklist 
+> returns 1 if successful, otherwise 0.
 
-* void printAllParked()
+* int printAllParked()
 > This function will print all the vehicle information which is currently parked in the parking space
+> returns 1 if successful, otherwise 0.
 
 * int SearchByLicensePlate() 
 > This will take the License plate number from User and Displays all entries for that Specific Vehicle

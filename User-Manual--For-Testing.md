@@ -1,4 +1,4 @@
-The instructions on how to run the test program is given in the installation section of Readme.md
+The instructions on how to run the test program is given in the installation section of Readme.md Which can be found using the link here: https://github.com/zareef8/Group_J_PARKING_LOT_MANGEMENT_SYSTEM/blob/Master/README.md
 
 After running the test program, the welcome screen will pop up and then press any key to continue:
 

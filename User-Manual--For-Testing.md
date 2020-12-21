@@ -2,7 +2,8 @@ The instructions on how to run the test program is given in the installation sec
 
 After running the test program, the welcome screen will pop up and then press any key to continue:
 
-![newtestcode](https://user-images.githubusercontent.com/71241275/102735045-6865bb00-430f-11eb-90a4-cb86edb7d442.jpg)
+![qqqqqqqqqqqq](https://user-images.githubusercontent.com/71241275/102742933-34e15b80-4324-11eb-9c3d-3a23c3d432b1.jpg)
+
 
 
 Fig. Test Program welcome page
